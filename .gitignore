@@ -1,1 +1,7 @@
-.venv
+.venv/
+create/
+__pycache__/
+*.bak*
+run-eso.sh
+*.env
+.env*
