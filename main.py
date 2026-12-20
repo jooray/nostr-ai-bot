@@ -109,7 +109,7 @@ def run():
                 if (len(content) < 4):
                     continue
                 print(f"Received public note: {content}")
-                if recipient_pubkey != private_key.public_key.bech32():
+                if recipient_pubkey != private_key.public_key.hex():
                     print("Responding...")
                     reply = Event(
                         content=respond(content),
